@@ -2,7 +2,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="hero-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="hero.png">
-  <img src="hero.png" width="830" alt="tools and infra for the agentic era. fast, secure and reliable.">
+  <img src="hero.png" width="100%" alt="tools and infra for the agentic era. fast, secure and reliable.">
 </picture>
 </p>
 
@@ -20,7 +20,7 @@ We want absolute excellence in software. Our tools never touch your work unless 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whiteheap/residue-cli/main/docs/assets/hero-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whiteheap/residue-cli/main/docs/assets/hero.png">
-  <img src="https://raw.githubusercontent.com/whiteheap/residue-cli/main/docs/assets/hero.png" width="830" alt="Reclaim your storage from Git worktrees, automatically and safely.">
+  <img src="https://raw.githubusercontent.com/whiteheap/residue-cli/main/docs/assets/hero.png" width="100%" alt="Reclaim your storage from Git worktrees, automatically and safely.">
 </picture>
 </p>
 
@@ -42,7 +42,7 @@ Website: [residue.whiteheap.com](https://residue.whiteheap.com) · Source: [gith
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/assets/hero-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/assets/hero.png">
-  <img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/assets/hero.png" width="830" alt="Reclaim your storage from Git worktrees, in a Mac app.">
+  <img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/assets/hero.png" width="100%" alt="Reclaim your storage from Git worktrees, in a Mac app.">
 </picture>
 </p>
 
@@ -58,15 +58,15 @@ Then drag residue to Applications. It needs macOS 13 or later, on Apple silicon 
 Worktrees sizes each worktree by the space removing it frees, and shows what keeps each one. Restore lists what residue can bring back, and Freed what it has freed.
 
 <p>
-<img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/screenshots/worktrees.png" width="830" alt="The Worktrees screen: a line that says automatic cleanup freed about 70.3 MB, 1 worktree, since the app was last open, with a link to Freed. Below it, 1.3 GB reclaimable, 6 of 11 worktrees can go, about 975 MB freed in the last 7 days. A treemap sizes each worktree by the space removing it frees, grouped by repository: white for can go, gray for kept, hatched for unknown. Below it, each worktree's checks and verdict.">
+<img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/screenshots/worktrees.png" width="100%" alt="The Worktrees screen: a line that says automatic cleanup freed about 70.3 MB, 1 worktree, since the app was last open, with a link to Freed. Below it, 1.3 GB reclaimable, 6 of 11 worktrees can go, about 975 MB freed in the last 7 days. A treemap sizes each worktree by the space removing it frees, grouped by repository: white for can go, gray for kept, hatched for unknown. Below it, each worktree's checks and verdict.">
 </p>
 
 <p>
-<img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/screenshots/restore.png" width="830" alt="The Restore screen: 237 MB reclaimable in 2 trash entries, then what residue can bring back, newest first. Each removed worktree's row gives its name and branch, how long ago and by what it was removed, the space that freed, the date it is restorable until at least, its path, and the ignored files it comes back without. The newest, acme-mobile-release-2-5, was removed just now by residue watch because its upstream branch was deleted: 70.3 MB freed, restorable until at least Jan 31, 2027, 12 weeks after its removal, and it comes back without node_modules/ (1 file, 70.3 MB). The rows removed by residue remove are restorable until at least Dec 8, 2026, 30 days after their removal. A trash entry, moved to the trash 2 days ago, holds 132 MB until the first cleanup after 7 days deletes it and leaves a removal record. Each row has a Restore button.">
+<img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/screenshots/restore.png" width="100%" alt="The Restore screen: 237 MB reclaimable in 2 trash entries, then what residue can bring back, newest first. Each removed worktree's row gives its name and branch, how long ago and by what it was removed, the space that freed, the date it is restorable until at least, its path, and the ignored files it comes back without. The newest, acme-mobile-release-2-5, was removed just now by residue watch because its upstream branch was deleted: 70.3 MB freed, restorable until at least Jan 31, 2027, 12 weeks after its removal, and it comes back without node_modules/ (1 file, 70.3 MB). The rows removed by residue remove are restorable until at least Dec 8, 2026, 30 days after their removal. A trash entry, moved to the trash 2 days ago, holds 132 MB until the first cleanup after 7 days deletes it and leaves a removal record. Each row has a Restore button.">
 </p>
 
 <p>
-<img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/screenshots/freed.png" width="830" alt="The Freed screen: 975 MB freed in the last 7 days, 2.1 GB in the last 30, 5.9 GB all time and 215 MB since the app was last open, a column for each of the last 12 weeks, the space each command freed (residue watch, residue remove --all and residue remove by hand), and the space freed in each repository, most first.">
+<img src="https://raw.githubusercontent.com/whiteheap/residue-ui/main/docs/screenshots/freed.png" width="100%" alt="The Freed screen: 975 MB freed in the last 7 days, 2.1 GB in the last 30, 5.9 GB all time and 215 MB since the app was last open, a column for each of the last 12 weeks, the space each command freed (residue watch, residue remove --all and residue remove by hand), and the space freed in each repository, most first.">
 </p>
 
 The screenshots show example repositories and a made-up history of removals.
